@@ -1,0 +1,20 @@
+[
+  {
+    "Updates": "1",
+    "Correct": 33,
+    "Accuracy (%)": 16.5,
+    "Test loss": 1.794
+  },
+  {
+    "Updates": "60",
+    "Correct": 200,
+    "Accuracy (%)": 100.0,
+    "Test loss": 0.1903
+  },
+  {
+    "Updates": "240",
+    "Correct": 200,
+    "Accuracy (%)": 100.0,
+    "Test loss": 0.0132
+  }
+]
